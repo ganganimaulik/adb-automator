@@ -18,6 +18,7 @@ import atexit
 import base64
 import io
 import logging
+import os
 import re
 import socket
 import subprocess
@@ -808,6 +809,7 @@ class Device:
         self._d: Optional[u2.Device] = None
         self._size: Tuple[int, int] = (0, 0)
         self._recoveries = 0
+        self._credential_attempts: set[str] = set()
 
     # -- lifecycle ---------------------------------------------------------
 
@@ -1921,19 +1923,103 @@ class Device:
 
     def is_locked(self) -> bool:
         out = self._safe(lambda: self.shell("dumpsys window", timeout=15)) or ""
-        return "mDreamingLockscreen=true" in out
+        return ("mDreamingLockscreen=true" in out
+                or "mShowingLockscreen=true" in out
+                or "isStatusBarKeyguard=true" in out)
 
     def wake(self) -> None:
-        """Turn the screen on. Nothing is swiped.
-
-        This used to swipe up as well, whenever `dumpsys` said the lockscreen was
-        showing -- a gesture on whatever was drawn if that reading was wrong,
-        and on a card deck a swipe up can be a decision about the card. A lock
-        screen is a screen like any other: the model sees it and can swipe, and
-        a PIN or a pattern still needs a human.
-        """
+        """Wake the display and optionally authenticate on Android System UI."""
         if not self.is_awake():
             self._safe(lambda: self.u2.screen_on())
+        if os.getenv("ADBAGENT_UNLOCK") and self.is_locked():
+            self.try_unlock()
+
+    def _credential_device(self) -> bool:
+        serial = os.getenv("ADBAGENT_AUTH_SERIAL")
+        return bool(serial and self.u2.serial == serial)
+
+    def try_unlock(self) -> bool:
+        """One attempt per connection. Never send digits to a generic window."""
+        secret = os.getenv("ADBAGENT_UNLOCK")
+        if not secret or "unlock" in self._credential_attempts:
+            return False
+        try:
+            if not self._credential_device() or not self.is_locked():
+                return False
+            self._credential_attempts.add("unlock")
+
+            def control(name):
+                return self.u2(packageName="com.android.systemui",
+                               resourceId="com.android.systemui:id/" + name)
+
+            password = control("passwordEntry")
+            if not password.exists() and not control("key0").exists():
+                w, h = self.size
+                self.swipe(w // 2, h * 4 // 5, w // 2, h // 5)
+                time.sleep(0.6)
+            if not self.is_locked():
+                return True
+            if password.exists():
+                if not password.set_text(secret, timeout=1):
+                    return False
+                if password.exists() and self.is_locked():
+                    self.press("enter")
+            elif secret.isascii() and secret.isdigit() and control("key0").exists():
+                for digit in secret:
+                    control("key" + digit).click(timeout=1)
+                time.sleep(0.4)
+                if self.is_locked() and control("key_enter").exists():
+                    control("key_enter").click(timeout=1)
+            else:
+                return False
+            time.sleep(0.6)
+            return not self.is_locked()
+        except Exception:
+            # RPC errors may include their arguments.
+            return False
+
+    def fill_login(self, screen: Screen) -> bool:
+        """Use a package-bound selector, never the clipboard or action history."""
+        package = os.getenv("ADBAGENT_AUTH_PACKAGE")
+        if not package or package != screen.package or package == "com.android.systemui":
+            return False
+        try:
+            if not self._credential_device():
+                return False
+            for el in screen.elements:
+                if not el.editable:
+                    continue
+                label = " ".join((el.resource_id, el.hint, el.content_desc, el.text))
+                if re.search(r"card|cvv|cvc|billing|expiry|expiration|bank|routing|iban|"
+                             r"social.security|ssn|security.code|payment|sort.code", label, re.I):
+                    return False
+            for kind in ("PASSWORD", "PIN", "OTP"):
+                prefix = "ADBAGENT_" + kind
+                secret = os.getenv(prefix)
+                field = os.getenv(prefix + "_FIELD")
+                if not secret or not field or kind in self._credential_attempts:
+                    continue
+                rid = package + ":id/" + field
+                if not any(el.package == package and el.resource_id_raw == rid
+                           and el.editable and el.enabled for el in screen.elements):
+                    continue
+                target = self.u2(packageName=package, resourceId=rid, enabled=True)
+                if target.count != 1:
+                    return False
+                self._credential_attempts.add(kind)
+                if not target.set_text(secret, timeout=1):
+                    return False
+                submit = os.getenv(prefix + "_SUBMIT")
+                if submit and target.exists():
+                    button = self.u2(packageName=package, resourceId=package + ":id/" + submit,
+                                     enabled=True, clickable=True)
+                    if button.count == 1 and target.exists():
+                        button.click(timeout=1)
+                time.sleep(0.5)
+                return True
+        except Exception:
+            return False
+        return False
 
     def recover(self, tier: int = 1) -> bool:
         """Escalating recovery. Returns True when the device answers again."""

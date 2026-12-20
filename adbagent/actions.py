@@ -180,7 +180,7 @@ class Note(BaseModel):
                     "item name or label (e.g. \"9:45\", \"Item B\", \"total\"). "
                     "Reuse the SAME key to correct a value you already sent.")
     value: str = Field(
-        description="The fact itself, e.g. \"chicken 425g (+1g vs menu 424g)\".")
+        description="The fact itself, e.g. \"$15 (+$2 vs the $13 listed)\".")
 
 
 class PlanStep(BaseModel):

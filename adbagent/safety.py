@@ -2,9 +2,8 @@
 
 Ordered by how much damage the thing being prevented would do.
 
-1. **Credentials.** The agent never types a password, PIN, one-time code or card
-   number. It detects those screens, stops, and hands control to the person. The
-   screen is not written to artifacts and not learned.
+1. **Credentials.** Detected fields stay out of model decisions. Local credentials
+   can fill explicitly mapped login fields. Other sensitive screens hand over.
 2. **Irreversible actions.** Sending, buying, deleting, posting. These need a
    human yes, and they can never be replayed from cache -- the token that names
    them is stored as forbidden, so a cached step that would tap one is refused
@@ -18,6 +17,7 @@ Ordered by how much damage the thing being prevented would do.
 from __future__ import annotations
 
 import logging
+import os
 import re
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Set, Tuple
@@ -62,10 +62,15 @@ def sensitive_screen(screen: Screen) -> Optional[SensitiveFinding]:
             return SensitiveFinding("a password field is focused on this screen", el)
     for el in screen.elements:
         if el.editable:
+            if screen.package and screen.package == os.getenv("ADBAGENT_AUTH_PACKAGE"):
+                for kind in ("PASSWORD", "PIN", "OTP"):
+                    field = os.getenv(f"ADBAGENT_{kind}_FIELD")
+                    if field and el.resource_id_raw == f"{screen.package}:id/{field}":
+                        return SensitiveFinding("a configured login field requires local entry", el)
             context = " ".join(filter(None, (el.best_text, el.hint, el.resource_id)))
-            if SENSITIVE_TEXT.search(context):
+            if SENSITIVE_TEXT.search(context.replace("_", " ")):
                 return SensitiveFinding(
-                    f"an input field asks for {context.strip()!r}", el)
+                    "a sensitive input field requires local entry", el)
     return None
 
 

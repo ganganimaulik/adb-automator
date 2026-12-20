@@ -1,0 +1,734 @@
+[
+  {
+    "name": "https://terastaticc.com/assets/libs/dplogid-2.0.3.min.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/index.nfnforec.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/vue-vendor.dceqdij4.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/pinia.c4v1ov08.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/vue-router.i1ivxc4x.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/vue-i18n.cb6oecpw.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/utils-vendor.ky1gif58.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/crypto-vendor.g97jrybl.js",
+    "type": "other"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/index.i0fa2u6x.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/shareLink.jnyr0o7d.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/share.gpmunt6z.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/ui-library.cjbzmx9t.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ui-library.i63w1mfa.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/_plugin-vue_export-helper.ou69qqfo.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/index.k5vs3ep9.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/index.m04y98aq.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/report.fivk7q2r.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/shareLink.ds73vac6.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/i18n-en.lj26oy1w.js",
+    "type": "script"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?pathname=%2Fsharing%2Flink&referrer=&app_id=20&type=tera_page_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&ad_source=&origin_source=&coding_scene=&coding_from=&url_type=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&t=1793394707000",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?pathname=%2Fsharing%2Flink&referrer=&app_id=20&type=tera_page_show_unlogin&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&ad_source=&origin_source=&coding_scene=&coding_from=&url_type=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&t=1793394707011",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/check/login?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/membership/proxy/user?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&version=0&devuid=0&cuid=0&lang=en&client=web&pass_version=2.8&clientfrom=h5&pcftoken=b9f413f203335111c3118a05553c2d6e&method=query&membership_version=1.0&psign=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/unzip-preview-dialog.ew3ud7ci.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/unzip-preview-dialog.gp1cf2e3.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ic_other.gg8v08ca.png",
+    "type": "css"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/iconfont.b6xxl6jt.woff2?t=1752562878865",
+    "type": "css"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/qrcode.ew3dsabx.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/TeraBox.dghyxkcj.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/global.kmpecty4.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ai-top.h6n10og1.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ai-illustration.d6b3t8tz.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ai-btn.o2wwka98.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/phone.i3igitvf.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/three-point.fmbuwg8j.png",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=89604400747146610001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/share/list?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&page=1&num=20&web=1&scene=&shorturl=Rx1FaWDJakcmfIfLy7fP-w&root=1&by=time&order=desc&app_id=250528&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=47559500172602680001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/shorturlinfo?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&shorturl=1Rx1FaWDJakcmfIfLy7fP-w&root=1&scene=&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=22005700116600360001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=48304500124591180001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/share/webmaster/check?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&bdstoken=&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=51440700204109750001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=12867600734020530001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/passport/getpubkey?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&version=0&devuid=0&cuid=0&lang=en",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/common-static/favicon.ico",
+    "type": "other"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?errno=-6&newno=&request_id=114918150089141920&show_msg=&hasError=true&params=undefined&app_id=250528&type=%2Fapi%2Fcheck%2Flogin_web_interface_error&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394707348",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?errno=100003&error_code=100003&error_msg=Invalid%20Bduss&request_id=114918189931806522&hasError=true&params=%7B%22client%22%3A%22web%22%2C%22pass_version%22%3A%222.8%22%2C%22lang%22%3A%22en%22%2C%22clientfrom%22%3A%22h5%22%2C%22pcftoken%22%3A%22b9f413f203335111c3118a05553c2d6e%22%2C%22method%22%3A%22query%22%2C%22membership_version%22%3A%221.0%22%7D&uk=0&referrer=&app_id=20&type=v5_web_share_%2Frest%2F2.0%2Fmembership%2Fproxy%2Fuser_web_interface_error&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&ad_source=&origin_source=&coding_scene=&coding_from=&url_type=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&t=1793394707737",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/empty.g7n86t72.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ic_dir.j413ovta.png",
+    "type": "css"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/expand.ol0yrk4z.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/choose.h4sk0p50.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/right.i3l7lrp4.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/sort.ieeikd9p.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/listmode1.d235ujve.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/gridmode2.cfubdqmm.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/image_2.gr6m457t.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/image_1.hxdgtr8n.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/image_3.nrellxfi.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/to-app-logo.fhb4hd9v.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/pc.gwdtgiu8.png",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/share/querysurltransfer?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&bdstoken=&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=11456900657024800001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/dar-card.gzyyz5im.png",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/pull?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&position=7&lang=en&os_type=1&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=13068200298092800001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/share/webmaster/getplan?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&suk=4402151932891&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=79362500343993020001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?name=sharingLink&type=page_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707883",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?linkType=webmaster_link&type=web_share_ai_ppt_banner_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707884",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?time=749.2000000476837&type=web_share_page_show_FP_FIRST&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707885",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?time=864.3000000119209&type=web_share_page_show_FP_SECOND&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707886",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?time=1870.300000011921&type=web_share_page_show_FCP&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707886",
+    "type": "img"
+  },
+  {
+    "name": "https://www.googletagmanager.com/gtag/js?id=AW-10857453203",
+    "type": "script"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?cost=697&type=share_page_share_list_cost&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707941",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=current_file&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707941",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?cost=820&type=share_page_api_shorturlinfo_cost&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707943",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?fileTypes=folder&isFolder=true&type=sharelist_resource_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707944",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=free_resource_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707944",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=save_resource_btn_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707945",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?surl=Rx1FaWDJakcmfIfLy7fP-w&isLogin=false&referrer=&isUserSelfLink=false&channelSrc=&expScene=none&type=share_page_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707945",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=share_page_show_key_way&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394707946",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?errno=-6&url=%2Fshare%2Fwebmaster%2Fcheck&method=get&params=%7B%22bdstoken%22%3A%22%22%7D&newno=&request_id=114918269032743970&show_msg=&hasError=true&uk=0&type=%2Fshare%2Fwebmaster%2Fcheck_interface_error&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708010",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=load_sdk_script_at_lcp&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708228",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=init_all_sdk_script&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708228",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=dy_sdk_analytics_init&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708229",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=dy_sdk_analytics_success&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708230",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=dy_sdk_badjs_init&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708230",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=dy_sdk_badjs_init_success&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708231",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?loadWay=requestIdleCallback&type=load_sdk_script_way&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708232",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?errno=-6&url=%2Fshare%2Fquerysurltransfer&method=post&params=%7B%22bdstoken%22%3A%22%22%7D&data=%7B%22sid%22%3A62933470382%2C%22suk%22%3A4402151932891%7D&newno=&request_id=114918341724181630&show_msg=&hasError=true&uk=0&type=%2Fshare%2Fquerysurltransfer_interface_error&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708239",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?abGroup=1&type=web_share_swiper_banner_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708239",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/ndbs/nd_bundle_430546.js",
+    "type": "script"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=dy_sdk_lazy_login_scripts_init&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708245",
+    "type": "img"
+  },
+  {
+    "name": "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js",
+    "type": "script"
+  },
+  {
+    "name": "https://t1.kakaocdn.net/kakao_js_sdk/v1/kakao.min.js",
+    "type": "script"
+  },
+  {
+    "name": "https://accounts.google.com/gsi/client",
+    "type": "script"
+  },
+  {
+    "name": "https://static.line-scdn.net/liff/edge/2/sdk.js",
+    "type": "script"
+  },
+  {
+    "name": "https://connect.facebook.net/en_US/sdk.js",
+    "type": "script"
+  },
+  {
+    "name": "https://www.terabox.com/wfm/jnqp",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?src=https%3A%2F%2Fterastaticc.com%2Fndbs%2Fnd_bundle_430546.js&type=dy_sdk_script_onload&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708597",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?total=1&success=1&failed=0&type=dy_sdk_lazy_login_scripts_success&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708597",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.com/measurement/conversion?random=1793394708728&cv=11&tid=G-K6JMPYL99R&fst=1793394708728&fmt=8&en=page_view&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&gacid=1246254120.1793394709&ibt=1&hn=www.googleadservices.com&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&npa=0&pscdl=noapi&auid=709510174.1793394709&gtm_ee=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&rcb=7",
+    "type": "fetch"
+  },
+  {
+    "name": "https://www.google.com/measurement/conversion?random=1793394708728&cv=11&tid=G-K6JMPYL99R&fst=1793394708728&fmt=8&en=first_visit&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&gacid=1246254120.1793394709&ibt=1&hn=www.googleadservices.com&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&npa=0&pscdl=noapi&auid=709510174.1793394709&gtm_ee=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&rcb=7",
+    "type": "fetch"
+  },
+  {
+    "name": "https://www.google.com/measurement/conversion?random=1793394708728&cv=11&tid=G-K6JMPYL99R&fst=1793394708728&fmt=8&en=session_start&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&gacid=1246254120.1793394709&ibt=1&hn=www.googleadservices.com&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&npa=0&pscdl=noapi&auid=709510174.1793394709&gtm_ee=1&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&rcb=7",
+    "type": "fetch"
+  },
+  {
+    "name": "https://analytics.google.com/g/collect?v=2&tid=G-K6JMPYL99R&gtm=45be6as1v9194449087za208zd9194449087xf1&_p=1793394707938&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&_prs=ok&cid=1246254120.1793394709&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=7&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&sid=1793394708&sct=1&seg=0&dl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&dt=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&en=page_view&_fv=2&_nsi=1&_ss=2&_c=1&_ee=1&tfd=3414",
+    "type": "fetch"
+  },
+  {
+    "name": "https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-K6JMPYL99R&cid=1246254120.1793394709&gtm=45be6as1v9194449087za208zd9194449087xf1&rcb=7&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183",
+    "type": "beacon"
+  },
+  {
+    "name": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10857453203/?random=1793394708828&cv=11&fst=1793394708828&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "type": "script"
+  },
+  {
+    "name": "https://www.google.com/rmkt/collect/10857453203/?random=1793394708828&cv=11&fst=1793394708828&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+    "type": "fetch"
+  },
+  {
+    "name": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10884190612/?random=1793394708868&cv=11&fst=1793394708868&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "type": "script"
+  },
+  {
+    "name": "https://www.google.com/rmkt/collect/10884190612/?random=1793394708868&cv=11&fst=1793394708868&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+    "type": "fetch"
+  },
+  {
+    "name": "https://www.google.co.in/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-K6JMPYL99R&cid=1246254120.1793394709&gtm=45be6as1v9194449087za208zd9194449087xf1&rcb=7&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&z=334869521",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=709510174.1793394709&dt=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&tid=AW-10857453203&en=page_view&dl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&scrsrc=www.googletagmanager.com&rnd=1120652769.1793394709&navt=n&npa=0&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&tft=1793394708886&tfd=3479&tids=AW-10857453203~AW-10884190612&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "name": "https://ad.doubleclick.net/ccm/s/collect?auid=709510174.1793394709&gtm=45be6as1v9194449087za208zd9194449087xecxf1&fmt=8",
+    "type": "fetch"
+  },
+  {
+    "name": "https://www.google.com/measurement/conversion?random=1793394708895&cv=11&tid=G-K6JMPYL99R&fst=1793394708895&fmt=8&en=scroll&gtm=45be6as1v9194449087za200zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&gacid=1246254120.1793394709&ibt=1&hn=www.googleadservices.com&ae=a&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&rcb=7",
+    "type": "fetch"
+  },
+  {
+    "name": "https://analytics.google.com/g/collect?v=2&tid=G-K6JMPYL99R&gtm=45be6as1v9194449087za200zd9194449087xf1&_p=1793394707938&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAACQC&_prs=ok&ae=a&cid=1246254120.1793394709&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=7&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-gb&_s=2&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&sid=1793394708&sct=1&seg=0&dl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&dt=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&en=scroll&_c=1&epn.percent_scrolled=90&tfd=3522",
+    "type": "fetch"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?src=https%3A%2F%2Fwww.googletagmanager.com%2Fgtag%2Fjs%3Fid%3DAW-10857453203&type=dy_sdk_script_onload&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394708969",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=apple&status=load_success&repository=terabox-fe-webv5-login&src=https%3A%2F%2Fappleid.cdn-apple.com%2Fappleauth%2Fstatic%2Fjsapi%2Fappleid%2F1%2Fen_US%2Fappleid.auth.js&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394708972",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://connect.facebook.net/en_US/bundle/sdk.js/",
+    "type": "script"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=facebook&status=load_success&repository=terabox-fe-webv5-login&src=https%3A%2F%2Fconnect.facebook.net%2Fen_US%2Fsdk.js&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394708980",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=line&status=load_success&repository=terabox-fe-webv5-login&src=https%3A%2F%2Fstatic.line-scdn.net%2Fliff%2Fedge%2F2%2Fsdk.js&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394709004",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=apple&status=init_success&repository=terabox-fe-webv5-login&retry=0&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394709014",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=kakao&status=load_success&repository=terabox-fe-webv5-login&src=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_js_sdk%2Fv1%2Fkakao.min.js&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394709030",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=google&status=load_success&repository=terabox-fe-webv5-login&src=https%3A%2F%2Faccounts.google.com%2Fgsi%2Fclient&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394709044",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://accounts.google.com/gsi/style",
+    "type": "link"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?sdk_type=google&status=init_success&repository=terabox-fe-webv5-login&retry=1&app_id=250528&type=thirdparty_sdk_status&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&t=1793394710023",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/dumptimestamp?method=get&app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.google.com/pagead/1p-user-list/10857453203/?random=1793394708828&cv=11&fst=1793394000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAQM4h3KjDVn4WzDEMIgxxqajGDYtIKCeCRxGxSy8-eo3EMROXLhE_ufhy6KDKYP-XQQDIZyGy_hd6gmwwG1gR_SIFy0iYhgYE8jfE7Jg9hoRx5a8Kl2YPak7QIr6HZXlWdWECwCmV07caIllAK7ZChWltVE73-lADBPVccpVsG__dOGwv1A3wWPhvpyNQuTRyaZzjG6aAi1XRgu70nmbg2xpedIF-t68VLPJXqF2QoqTdgPJ-lqyacfyCKuik1KqxVLfJ2Bzad8cGOUUQNGckIjPZ2A&random=3627472903&rmt_tld=0&ipr=y",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.co.in/pagead/1p-user-list/10857453203/?random=1793394708828&cv=11&fst=1793394000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAQM4h3KjDVn4WzDEMIgxxqajGDYtIKCeCRxGxSy8-eo3EMROXLhE_ufhy6KDKYP-XQQDIZyGy_hd6gmwwG1gR_SIFy0iYhgYE8jfE7Jg9hoRx5a8Kl2YPak7QIr6HZXlWdWECwCmV07caIllAK7ZChWltVE73-lADBPVccpVsG__dOGwv1A3wWPhvpyNQuTRyaZzjG6aAi1XRgu70nmbg2xpedIF-t68VLPJXqF2QoqTdgPJ-lqyacfyCKuik1KqxVLfJ2Bzad8cGOUUQNGckIjPZ2A&random=3627472903&rmt_tld=1&ipr=y",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.com/pagead/1p-user-list/10884190612/?random=1793394708868&cv=11&fst=1793394000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAQM4h3LOBXNfdOOzKfK2avHB4naSMBlzcyYWphIbSSOLPpZNBpFBrr5ZIT4DQeGkfdsUlkaIPborJfxj8fhzQzFNMcecBzka0WEBGUkunDpvj2VuYSgudB91oXHZJKafgRMYWTgEFkCBvuZ4HtmU5Ki-fGcNrNa5pnPJHq5d8A8bHhjyBfc53ZiMD3Uj24uwZxxA6fl_OAZZO4VRRYrLywzhIb9K8f7FwpHC8PhTs6dUPS2k_Oy8AAUbDiE8rbtRUp_33kphFLlibZI3eCJyW8VMbTQ&random=680798880&rmt_tld=0&ipr=y",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.co.in/pagead/1p-user-list/10884190612/?random=1793394708868&cv=11&fst=1793394000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6as1v9194449087za208zd9194449087xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118131808~118897920~118897930~120213116~120385423~120420415~120469145~120469153~121246026~121246034~123636746~123691370~123814183&u_w=800&u_h=600&url=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&rcb=7&frm=0&tiba=Wes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=709510174.1793394709&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAQM4h3LOBXNfdOOzKfK2avHB4naSMBlzcyYWphIbSSOLPpZNBpFBrr5ZIT4DQeGkfdsUlkaIPborJfxj8fhzQzFNMcecBzka0WEBGUkunDpvj2VuYSgudB91oXHZJKafgRMYWTgEFkCBvuZ4HtmU5Ki-fGcNrNa5pnPJHq5d8A8bHhjyBfc53ZiMD3Uj24uwZxxA6fl_OAZZO4VRRYrLywzhIb9K8f7FwpHC8PhTs6dUPS2k_Oy8AAUbDiE8rbtRUp_33kphFLlibZI3eCJyW8VMbTQ&random=680798880&rmt_tld=1&ipr=y",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=65cbe56e4f951eaf2f97e41913653aca&method=set&time=1793394710&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/share/list?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&page=1&num=20&web=1&scene=&shorturl=Rx1FaWDJakcmfIfLy7fP-w&dir=%2FWes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&by=time&order=desc&app_id=250528&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=96406000206505770001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?path=%2FWes%20McDowell%20-%20YouTube%20to%20Clients%20Academy&type=folder_click&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394712248",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=778e7f83b74bfd3a59162ef37ba48046&method=set&time=1793394711&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=c3fe5a770d682180bbf5e45cafa154d0&method=set&time=1793394712&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/ic_txt.nixwxbzf.png",
+    "type": "css"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/not-expand.gpm2q7jv.png",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=23c4cbe60a1b8c26befac09ff1e5b9ce&method=set&time=1793394712&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=c5429b293f49ab012eae0f3c028e29a9&method=set&time=1793394713&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=7ec9bdb855d91bc146f6639c05c4a168&method=set&time=1793394713&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/2.0/netdisk/felog?app_id=250528&web=1&channel=dubox&clienttype=0&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&sign=6bd4ffd2e6e9c66bbe348efb9ef6a79b&method=set&time=1793394713&device_id=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU&device_type=0",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/index.qoposnzk.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/useMenuAction.f0a7ds9w.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/docToast.oujhsna9.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/useMenuAction.jodxcsex.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/index.cb76dosq.css",
+    "type": "link"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/js/chat-rail.bro04962.js",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/chat-rail.n1iwl377.css",
+    "type": "link"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?path=%2FWes%20McDowell%20-%20YouTube%20to%20Clients%20Academy%2FUpgrade%20Your%20Account%20VIP%20-%20edollarearn.com.txt&type=file_click&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394716350",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?path=%2FWes%20McDowell%20-%20YouTube%20to%20Clients%20Academy%2FUpgrade%20Your%20Account%20VIP%20-%20edollarearn.com.txt&type=doc_click&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394716350",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=current_file&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394716351",
+    "type": "img"
+  },
+  {
+    "name": "https://data.terabox.com/rest/2.0/docview/text?method=info&object=0317359dc10a843475c8479c07188209&fid=4402151932891-250528-988768421777826&sign=FOTRE-DCb740ccc5511e5e8fedcff06b081203-sXt604YYkEDWfbENSVrBrAi%252BErc%253D&timestamp=1793394712&rt=sh&expires=24h&dp_logid=114919534759127071&file_type=txt&client_type=web&file_size=204",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/premiumPlusInactive.kjd2bren.png",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=87749400433894960001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=83715800359370310001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=16761100373713870001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/rest/1.0/operation/tcc/query?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&devuid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=37727100248606870001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?lockType=login&isLogin=false&docType=txt&type=doc_locked_btn_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394716435",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?chatExpand=true&isFullScreen=false&type=ai_logo_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394716466",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/share/ai/doc/info?clientfrom=h5&psign=0&pcftoken=b9f413f203335111c3118a05553c2d6e&clienttype=0&channel=dubox&md5=0317359dc10a843475c8479c07188209&fsid=988768421777826&surl=Rx1FaWDJakcmfIfLy7fP-w&lang=en&app_id=250528&web=1&jsToken=48F48CE3D8037BE01BDD37E3E3A554A1FEE342B8F97E4DE9301D4276F622A2303D3E3921BF080567D28AE95930C770176A5941C100B034A8275295AC834124DD882842FEDC9BD261F2E873B1B6E0FE94CC6E5048434CCD10DFDEB53DF0B89D8C&dp-logid=58254900787042080001",
+    "type": "xmlhttprequest"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/save.m74my6i9.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/download.m931z22e.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/lock-black.muc2rdzg.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/reduce.c5z17wi0.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/add.j1g3ieif.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/big.hd3tccxu.png",
+    "type": "img"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/search.ghj1eirv.svg",
+    "type": "css"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?support_ai=true&type=support_ai&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394717051",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?logged=false&purchaseState=free&canFullPreview=false&type=txt_preview_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394717052",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?type=web_share_page_file_download_btn_click&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394718419",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.com/recaptcha/enterprise.js?onload=reacptcha_callback&&render=explicit",
+    "type": "script"
+  },
+  {
+    "name": "https://terastaticc.com/fe-static/fe-v5-web-share/assets/close.js9ykrxd.svg",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?referrer=&app_id=20&type=v5_web_share_google_recaptcha_script_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&ad_source=&origin_source=&coding_scene=&coding_from=&url_type=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&t=1793394719033",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?from=share&ad_source=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&referrer=&app_id=20&type=v5_web_share_logincardv2_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&origin_source=&coding_scene=&coding_from=&url_type=&client=web&t=1793394719034",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?ad_source=&ad_utm_campaign=&ad_adgroup_id=&ad_assetgroup_id=&ad_utm_term=&ad_sub_source=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&ad_scene=&ad_sub_scene=&login_from=share&app_id=250528&type=ad_common_login_page_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&t=1793394719035",
+    "type": "img"
+  },
+  {
+    "name": "https://accounts.google.com/gsi/button?type=standard&theme=outline&size=large&shape=pill&logo_alignment=left&click_listener=()%3D%3E%7Bre%26%26re()%7D&width=300&is_fedcm_supported=true&client_id=279615118932-63v833bve8v8celgta4ng6b168eseohp.apps.googleusercontent.com&iframe_id=gsi_719096_169847&cas=rY6RLb69Filu%2FPrUzB9wp4DG51q%2FLRxQr7ELsdN6miI",
+    "type": "iframe"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?hasFolder=false&fileTypes=txt&curFileType=7&source=download&type=trigger_login_click&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394719108",
+    "type": "img"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?source=download_click&type=login_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&client=web&browserid=poscFifsf8Qs98qxn0mafOtfzBb-h_Pca4Ndz93OiCF6CxMNYwdbWDtyNMU%3D&isCloudflare=0&t=1793394719109",
+    "type": "img"
+  },
+  {
+    "name": "https://www.gstatic.com/recaptcha/releases/bSuJ2xBC8cHT21-c68JXN31m/recaptcha__en.js",
+    "type": "script"
+  },
+  {
+    "name": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LceASUfAAAAAHBcvTdvuPVie_9yzavGubPLOGTH&co=aHR0cHM6Ly93d3cudGVyYWJveC5jb206NDQz&hl=en&v=bSuJ2xBC8cHT21-c68JXN31m&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=gratsb7lki2l",
+    "type": "iframe"
+  },
+  {
+    "name": "https://www.terabox.com/api/analytics?referrer=&app_id=20&type=v5_web_share_google_recaptcha_render_show&clienttype=0&version=v5&currentUrl=https%3A%2F%2Fwww.terabox.com%2Fsharing%2Flink%3Fsurl%3DRx1FaWDJakcmfIfLy7fP-w%26clearCache%3D1&ad_source=&origin_source=&coding_scene=&coding_from=&url_type=&device_id=lKToOhQJoCcu8p280qQ5qSLqNAiTY3Xt&client=web&t=1793394720075",
+    "type": "img"
+  },
+  {
+    "name": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=bSuJ2xBC8cHT21-c68JXN31m&k=6LceASUfAAAAAHBcvTdvuPVie_9yzavGubPLOGTH&bft=0dAFcWeA6a-Ngg1kekzovTcSQBMMau4quQj4ASh2DfePPehcSDfxqIeWkuLbDENf65yv2EKbTFYNGavgb62D-7E549z1OshGaWOw",
+    "type": "iframe"
+  }
+]

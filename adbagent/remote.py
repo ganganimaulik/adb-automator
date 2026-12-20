@@ -303,6 +303,8 @@ class RemoteAgent(Agent):
         self._last_line = ""
         self._warnings: List[Tuple[int, str]] = []
         self._advised: set = set()
+        self._tinder_sampled = set()
+        self._tinder_alerts = set()
         self._skill_sent = ""
         self._briefed = False
         self._asked = 0
@@ -322,6 +324,9 @@ class RemoteAgent(Agent):
     def _loop(self, state: RunState, rec: Recorder) -> None:
         self._state = state
         self._rec = rec
+        if "Tinder" in state.goal and "Tinder notifications" in self.policy:
+            from .tinder import active_alerts
+            self._tinder_alerts = active_alerts(self.dev)
         super()._loop(state, rec)
 
     def _decide(self, state: RunState, rec: Recorder, screen: Screen,
@@ -651,9 +656,17 @@ class RemoteAgent(Agent):
             goal = kwargs.get("goal") or ""
             policy = prompts.policy_block(kwargs.get("policy") or "")
             happened = self._intro + happened
+        rendered = kwargs.get("rendered") or ""
+        if screen.package == "com.tinder" and "Tinder" in state.goal:
+            from .tinder import inbox_notes
+            notes = inbox_notes(screen, self.cfg.run.artifacts_dir,
+                                self.cfg.device.serial or "", self._tinder_sampled,
+                                self._tinder_alerts)
+            if notes:
+                rendered += "\n" + notes
         return Turn(step=state.step, package=screen.package,
                     skeleton=screen.skeleton_id,
-                    screen=kwargs.get("rendered") or "",
+                    screen=rendered,
                     notes=self._fresh_notes(kwargs.get("note") or ""),
                     budget=kwargs.get("budget") or "",
                     goal=goal, policy=policy,

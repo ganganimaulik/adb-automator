@@ -299,6 +299,13 @@ Things to know:
   allow it; the permission rule `mcp(adbagent/*)` allows all of adbagent's
   tools. A scheduled conversation (an *Automation*) needs it too, since nobody is
   there to click.
+- **Tools load up front.** Left to itself, Antigravity hands an MCP server's
+  tools to its agent on demand: it saves each tool's schema to a file and has
+  the agent read that file before calling the tool, so the agent spends its
+  first steps listing and reading them. adbagent marks its tools to be loaded up
+  front instead (`antigravity/alwaysLoad`), so the agent calls them directly. A
+  version of Antigravity that predates that mark still works, with those extra
+  steps.
 - **Screenshots.** Antigravity saves images that MCP tools return to a file
   instead of showing them inline, so its agent may only see adbagent's
   screenshots if it opens that file. It can still read every screen from the
@@ -345,7 +352,7 @@ policies if you don't remember their names.
 - **Logins, one-time codes, captchas** — the agent can hand you the phone: you
   get a prompt, do it on the phone, and accept to give it back.
 - **Password, PIN, one-time-code and payment screens** are never shown to the
-  agent. The session ends there unless it has handed you the phone.
+  model for entry. See [Local login](#local-login) for automatic filling.
 
 If your agent can't show adbagent's questions (it doesn't support MCP
 *elicitation*), the action is declined — never taken — and the agent is told
@@ -726,11 +733,48 @@ Turn learning off for one run with `--no-learn`, or for good with
 `skills.learn_after_run: false`. A run in which you took the phone is never
 learned from, and MCP sessions are not learned from yet.
 
+## Local login
+
+The CLI and MCP server read optional process environment variables. Set them
+before starting the process. Use a trusted local launcher or secret manager.
+Environment variables are plaintext and may be inherited by child processes.
+Keep secrets out of prompts, policies, tracked files and command history.
+
+| Variable | Value |
+| --- | --- |
+| `ADBAGENT_AUTH_SERIAL` | Exact connected device serial from `adb devices`, required for all entry |
+| `ADBAGENT_UNLOCK` | Known device PIN or password for Android System UI |
+| `ADBAGENT_AUTH_PACKAGE` | Exact application package for app login |
+| `ADBAGENT_PASSWORD_FIELD` | Resource name, e.g. `password` for `com.example:id/password` |
+| `ADBAGENT_PASSWORD` | Value to fill |
+| `ADBAGENT_PASSWORD_SUBMIT` | Optional resource name of the clickable login button |
+
+Replace `PASSWORD` in the last three names with `PIN` or `OTP` for those steps.
+Only configure the steps you need. For example, in PowerShell 7 with a
+single connected phone, run the following in a fresh terminal, then start
+your usual command there. Close the terminal afterwards.
+
+```powershell
+$env:ADBAGENT_AUTH_SERIAL = (adb get-serialno).Trim()
+$env:ADBAGENT_UNLOCK = Read-Host -MaskInput "Device PIN or password"
+$env:ADBAGENT_AUTH_PACKAGE = "com.example"
+$env:ADBAGENT_PASSWORD_FIELD = "password"
+$env:ADBAGENT_PASSWORD_SUBMIT = "login"
+$env:ADBAGENT_PASSWORD = Read-Host -MaskInput "App password"
+```
+
+Entry runs automatically when a matching field appears, once per kind per
+Device instance. A new session may attempt again. Supply a fresh OTP yourself.
+There is no SMS retrieval. Use a single editable field with a unique resource
+ID. If the app does not auto-submit, configure its submit button or finish
+manually. Unlock requires a detectable keyguard and accessible System UI
+keypad or password field. Patterns and vendor-specific layouts may require
+manual entry. A failed attempt can count toward the phone's lockout limit.
+
 ## Safety
 
-- **Credentials are never handled.** Password, PIN, one-time-code and payment
-  screens stop the run and hand the phone back to you; the model never sees
-  them.
+- **Login defaults to handover.** Configured credentials use local entry.
+  Detected payment fields still require manual entry.
 - **Irreversible actions ask first.** Anything that sends, buys, deletes, posts
   or signs out needs your yes. `--allow-destructive` skips the question, and
   `--unattended` refuses instead of asking.

@@ -1,0 +1,7 @@
+{
+  "error": "Failed to extract jsToken across all candidate domains",
+  "code": "token_extract_failed_all",
+  "details": {
+    "reason": "Verification challenge or invalid page on domain www.1024terabox.com"
+  }
+}

@@ -111,6 +111,10 @@ def test_the_tools_a_client_is_offered(cfg):
     # Everything after start_session names the session it is for.
     for name in ("act", "look", "approve", "hand_over", "end_session"):
         assert "session_id" in tools[name].input_schema["required"], name
+    # Antigravity loads every one up front, rather than having its model
+    # read each one's schema from a file before it may call it.
+    for name, tool in tools.items():
+        assert tool.meta == {"antigravity/alwaysLoad": True}, name
 
 
 def test_the_instructions_name_every_tool():

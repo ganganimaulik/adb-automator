@@ -161,6 +161,14 @@ def instructions(cfg: Config) -> str:
         "\n" + LET_GO_NOTE.format(minutes=minutes) + "\nPOLICIES\n", 1)
 
 
+#: Every tool's `_meta`. Antigravity hands a server's tools to its model on
+#: demand: one generic tool to call them all through, and a folder of schema
+#: files the model is told to read before it calls one. Seen: its scheduled
+#: passes listing that folder and reading three or four of the files every
+#: pass before they could act. This key has it load each tool up front
+#: instead, as a tool the model calls directly; other clients ignore it.
+ALWAYS_LOAD = {"antigravity/alwaysLoad": True}
+
 #: Every call after start_session names the session it is for (`Phone.own`).
 SessionId = Annotated[str, Field(description="The SESSION id start_session "
                                              "returned. Only the session you "
@@ -449,7 +457,7 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
             turn.happened.insert(0, note)
         return turn
 
-    @server.tool()
+    @server.tool(meta=ALWAYS_LOAD)
     def start_session(ctx: Context, goal: str = "", policy: str = "",
                       send_limits: str = "",
                       policies: Optional[List[str]] = None
@@ -481,7 +489,8 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
             goal, client_name(ctx), policy=policy, send_limits=send_limits,
             policies=policies or ())))
 
-    @server.tool(annotations=types.ToolAnnotations(read_only_hint=True))
+    @server.tool(annotations=types.ToolAnnotations(read_only_hint=True),
+                 meta=ALWAYS_LOAD)
     def list_policies() -> types.CallToolResult:
         """The owner's policies: the names start_session takes, and what each is for.
 
@@ -510,7 +519,7 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
         return types.CallToolResult(
             content=[types.TextContent(type="text", text="\n".join(lines))])
 
-    @server.tool()
+    @server.tool(meta=ALWAYS_LOAD)
     def act(session_id: SessionId,
             actions: Annotated[List[Step], Field(
                 description="Actions to do in order; usually one, or several "
@@ -525,7 +534,8 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
         turn = call(lambda: session.act(actions))
         return answer(without_person(session, turn, ctx))
 
-    @server.tool(annotations=types.ToolAnnotations(read_only_hint=True))
+    @server.tool(annotations=types.ToolAnnotations(read_only_hint=True),
+                 meta=ALWAYS_LOAD)
     def look(session_id: SessionId, ctx: Context,
              grid: bool = False) -> types.CallToolResult:
         """The current screen with a screenshot.
@@ -545,7 +555,7 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
             return DeclinedElicitation()
         return Elicit(f"{pending.prompt}\n\nAllow it?", Allow)
 
-    @server.tool()
+    @server.tool(meta=ALWAYS_LOAD)
     def approve(session_id: SessionId, request_id: int,
                 decision: Annotated[ElicitationResult[Allow], Resolve(ask_person)],
                 ctx: Context) -> types.CallToolResult:
@@ -577,7 +587,7 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
             f"rotation back. Accept when you are done to give it back to the "
             f"agent; decline to end the session.", HandBack)
 
-    @server.tool()
+    @server.tool(meta=ALWAYS_LOAD)
     def hand_over(session_id: SessionId, reason: str,
                   decision: Annotated[ElicitationResult[HandBack],
                                       Resolve(release_to_person)],
@@ -593,7 +603,7 @@ def build_server(cfg: Config, *, open_device: Callable[[Config], Any] = open_pho
         session.close("the person kept the phone")
         return answer(session.last or Turn(outcome="aborted"))
 
-    @server.tool()
+    @server.tool(meta=ALWAYS_LOAD)
     def end_session(session_id: SessionId, summary: str, failed: bool = False,
                     skip_remaining: bool = False) -> types.CallToolResult:
         """Finish: record `summary` as the answer and give the phone back.

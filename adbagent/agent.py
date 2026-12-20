@@ -1118,6 +1118,14 @@ class Agent:
             # at the bottom instead would let all of them through for free.
             state.steps_since_progress += 1
 
+            if (os.getenv("ADBAGENT_UNLOCK") and isinstance(self.dev, Device)
+                    and self.dev.is_locked()):
+                self.dev.wake()
+                if self.dev.is_locked():
+                    self._hand_over(state, "Device is still locked")
+                    return
+                screen = None
+
             # ---- 1. perceive (no LLM) -----------------------------------
             if screen is None:
                 t0_perceive = time.monotonic()
@@ -1151,6 +1159,9 @@ class Agent:
             # ---- 2. guards that need no model ---------------------------
             finding = safety.sensitive_screen(screen)
             if finding is not None:
+                if isinstance(self.dev, Device) and self.dev.fill_login(screen):
+                    screen = None
+                    continue
                 rec.event("sensitive", reason=finding.reason)
                 self._hand_over(state, finding.reason)
                 return
@@ -2054,6 +2065,9 @@ class Agent:
                 # Before anything looks at the frame -- the screenshot below is
                 # also the one the next turn is shown.
                 after = self._wait_out_blank(state, rec, screen, after)
+                if safety.sensitive_screen(after):
+                    screen = after
+                    continue
                 if want or action.action in ("scroll", "swipe") or state.want_screenshot:
                     # Also the screenshot the *next* turn will show the model, if
                     # it wants one -- `_ensure_screenshot` will not re-take it.
